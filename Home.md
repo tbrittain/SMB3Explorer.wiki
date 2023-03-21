@@ -22,7 +22,7 @@ The application has not been tested with save games from other platforms (Xbox, 
 
 The paths below are for Windows. The `%` syntax indicates an environment variable. For example, `%LOCALAPPDATA%` is the same as `C:\Users\YourUserName\AppData\Local` on most systems.
 
-- The default save game location is `%LOCALAPPDATA%\Metalhead\Super Mega Baseball 3\**your_steam_id**\savedata.sav`[^1]
+- The default save game<sup>[1](#footnote1)</sup> location is `%LOCALAPPDATA%\Metalhead\Super Mega Baseball 3\**your_steam_id**\savedata.sav`
 - The application supports automatically locating the save file, but you can also manually specify the location. Additionally, by right clicking on the manual selection button, you can select pre-extracted save game database.
 - Connecting to the database essentially represents a snapshot of the save game at that point in time.
 - The extracted save game databases are located in `%TEMP%`.
@@ -31,4 +31,4 @@ The paths below are for Windows. The `%` syntax indicates an environment variabl
   - You can also navigate to this folder by using the `Open Export Folder` File menu option.
 - As of version 1.1.0, the application will automatically check for updates on startup.
 
-[^1]: The save game is a ZLib compressed SQLite database, for those interested.
+<a name="footnote1">1</a>: The save game is a ZLib compressed SQLite database, for those interested.
