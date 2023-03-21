@@ -3,6 +3,7 @@
 1. Navigate to the [most recent release](https://github.com/tbrittain/SMB3Explorer/releases/latest)
 2. Go to the assets section and download the zip file (not the source code)
 3. Download and install the [Microsoft .NET 7 runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-7.0.3-windows-x64-installer?cid=getdotnetcore) (if not already installed). The application will not run without this, but it will prompt you to install it if you don't have it
+  - In the future, this step may not be necessary, but it is for right now unfortunately
 4. Extract the zip file to a location of your choice
 5. Run SMB3Explorer.exe
 
