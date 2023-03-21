@@ -10,8 +10,8 @@ The application has not been tested with save games from other platforms (Xbox, 
 
 ## Quick Links
 
-- [Installation instructions](Installation.md)
-- [Basic Usage](Usage.md)
+- [Installation instructions](https://github.com/tbrittain/SMB3Explorer/wiki/Installation)
+- [Basic Usage](https://github.com/tbrittain/SMB3Explorer/wiki/Usage)
 - [Discussions](https://github.com/tbrittain/SMB3Explorer/discussions)
   - If you have a question, please check the discussions first. If you don't find an answer, feel free to start a new discussion.
   - Feel free to start a discussion for any reason, including feature requests, or just to say hi.
